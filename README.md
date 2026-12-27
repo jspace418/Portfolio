@@ -27,48 +27,13 @@ Click below to See the video
 [![Demo Preview](https://img.youtube.com/vi/In62zRKPesg/maxresdefault.jpg)](https://youtu.be/In62zRKPesg)
 
 ### Instruction
-1. Clone [this](/InventoryManagement). Make sure you are using UNIX such as WSL, or any Linux distro. 
-2. Install Apache, PHP, and MySQL
-```bash
-sudo apt update
-sudo apt install apache2 php libapache2-mod-php php-mysql mysql-server -y
-``` 
-3. Start Apache and MySQL
-```bash
-sudo service apache2 start
-sudo service mysql start
-```
-4. Then, copy code into `/var/www/html`
-```bash
-sudo cp -r /path/to/project /var/www/html
-```
-5. Create user in MySQL
-```bash
-sudo mysql
-CREATE USER 'webuser'@'localhost' IDENTIFIED BY 'password';
-```
-> If you used different username and password, make sure use that credentials in [db_connect.php](InventoryManagement/db_connect.php).
+See [here](/InventoryManagement/README.md).
 
-After creating a user, you can access MySQl by
-```bash
-mysql -u webuser -p
-```
-where you will be prompted to enter the password. 
-
-6. Initialize SQL database by coping and pasting [startscript.sql](InventoryManagement/startscript.sql) in MySQL.
-
-7. In your web browser, go to http://localhost/mainmenu.php
-
-8. When finished, close Apache and MySQL
-```bash
-sudo service apache2 stop
-sudo service mysql stop
-```
 ## [Single Player Rhythm Game](/SinglePlayerRhythmGame/Final_Submission)
-- Created using C++ and Qt.
-- Course Project for Computer Science (Object-oriented Design & Analysis) course.
-- Emphasis on object-oriented design, and human-computer interaction.
-- Separated into 3 parts.
+- Created using C++ and Qt
+- Course Project for Computer Science (Object-oriented Design & Analysis) course
+- Emphasis on object-oriented design, and human-computer interaction
+- Separated into 3 parts
 
 ### Disclaimer
 Per artists' request and guideline for non-profit uses, the original song files won't be published or shared to public.
@@ -77,7 +42,7 @@ See each artists' website (links can be found [here](/SinglePlayerRhythmGame/Fin
 
 ### Part 1 - Proposal
 - Focuses on design proposal, and project planning
-- Details in the proposal PDF.
+- Details in the proposal PDF
 
 ### Part 2 - Mid-Fidelity
 - Partial implementation based on the proposal
