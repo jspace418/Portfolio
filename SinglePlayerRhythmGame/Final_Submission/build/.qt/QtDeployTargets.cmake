@@ -1,0 +1,5 @@
+set(__QT_DEPLOY_TARGETS "RhythmGame;rhythm_tests")
+set(__QT_DEPLOY_TARGET_RhythmGame_FILE "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/RhythmGame")
+set(__QT_DEPLOY_TARGET_RhythmGame_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_rhythm_tests_FILE "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests")
+set(__QT_DEPLOY_TARGET_rhythm_tests_TYPE EXECUTABLE)

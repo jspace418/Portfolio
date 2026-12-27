@@ -1,0 +1,455 @@
+{
+  "tests": 73,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "ChartParserTest",
+      "tests": 8,
+      "testsuite": [
+        {
+          "name": "ParsesValidChartWithTapAndHoldNotes",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/chart_parser_test.cpp",
+          "line": 34
+        },
+        {
+          "name": "RejectsInvalidLane",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/chart_parser_test.cpp",
+          "line": 70
+        },
+        {
+          "name": "RejectsNotesOutOfChronologicalOrder",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/chart_parser_test.cpp",
+          "line": 75
+        },
+        {
+          "name": "RejectsHoldWithZeroDuration",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/chart_parser_test.cpp",
+          "line": 80
+        },
+        {
+          "name": "RejectsTapWithNonzeroDuration",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/chart_parser_test.cpp",
+          "line": 85
+        },
+        {
+          "name": "RejectsUnsupportedLaneCount",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/chart_parser_test.cpp",
+          "line": 90
+        },
+        {
+          "name": "RejectsUnsupportedChartVersion",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/chart_parser_test.cpp",
+          "line": 102
+        },
+        {
+          "name": "RejectsMalformedNoteRow",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/chart_parser_test.cpp",
+          "line": 114
+        }
+      ]
+    },
+    {
+      "name": "JsonSaveStoreTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "SavesAndLoadsProfile",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/JsonSaveStore_test.cpp",
+          "line": 27
+        },
+        {
+          "name": "PreservesResultsForDifferentDifficulties",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/JsonSaveStore_test.cpp",
+          "line": 57
+        },
+        {
+          "name": "ReturnsNoProfileForUnknownPlayer",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/JsonSaveStore_test.cpp",
+          "line": 79
+        },
+        {
+          "name": "KeepsOnlyBestResultForEachDifficulty",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/JsonSaveStore_test.cpp",
+          "line": 84
+        }
+      ]
+    },
+    {
+      "name": "NormalJudgementTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "JudgesPerfectWithin50Milliseconds",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 23
+        },
+        {
+          "name": "JudgesGreatWithin75Milliseconds",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 32
+        },
+        {
+          "name": "JudgesGoodWithin100Milliseconds",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 40
+        },
+        {
+          "name": "JudgesMissOutside100Milliseconds",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 48
+        }
+      ]
+    },
+    {
+      "name": "StandardScoringPolicyTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ReturnsCorrectPoints",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 58
+        }
+      ]
+    },
+    {
+      "name": "NoteJudgeTest",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "AwardsPerfectPointsAndIncrementsCombo",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 82
+        },
+        {
+          "name": "HandlesEarlyAndLateInputs",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 92
+        },
+        {
+          "name": "AddsCorrectPointsForEachJudgement",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 102
+        },
+        {
+          "name": "MissAddsNoPointsAndResetsCombo",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 114
+        },
+        {
+          "name": "HandlesNegativeTimingDifference",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 128
+        },
+        {
+          "name": "HandlesExtremeTimingDifferences",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 135
+        }
+      ]
+    },
+    {
+      "name": "NoteJudgeValidationTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "RejectsNullJudgementPolicy",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 145
+        },
+        {
+          "name": "RejectsNullScoringPolicy",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 150
+        }
+      ]
+    },
+    {
+      "name": "ScoreTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "IgnoresZeroAndNegativePoints",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 157
+        }
+      ]
+    },
+    {
+      "name": "ComboTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "TracksCurrentAndMaximumCombo",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/gameplay_test.cpp",
+          "line": 170
+        }
+      ]
+    },
+    {
+      "name": "ProfileTest",
+      "tests": 12,
+      "testsuite": [
+        {
+          "name": "CreatesProfileWithPlayerName",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 14
+        },
+        {
+          "name": "RejectsEmptyPlayerName",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 23
+        },
+        {
+          "name": "UnlocksSong",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 30
+        },
+        {
+          "name": "DoesNotUnlockEmptySongId",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 39
+        },
+        {
+          "name": "DoesNotDuplicateUnlockedSongs",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 49
+        },
+        {
+          "name": "AddsAndRetrievesResult",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 61
+        },
+        {
+          "name": "ReturnsNullptrForMissingResult",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 80
+        },
+        {
+          "name": "StoresResultsForDifferentSongs",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 87
+        },
+        {
+          "name": "StoresResultsForDifferentDifficulties",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 101
+        },
+        {
+          "name": "ReplacesExistingResultWithHigherScore",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 122
+        },
+        {
+          "name": "KeepsExistingResultWhenNewScoreIsLower",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 141
+        },
+        {
+          "name": "KeepsExistingResultWhenNewScoreIsEqual",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 160
+        }
+      ]
+    },
+    {
+      "name": "SongResultTest",
+      "tests": 6,
+      "testsuite": [
+        {
+          "name": "RejectsEmptySongId",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 181
+        },
+        {
+          "name": "RejectsEmptyDifficulty",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 186
+        },
+        {
+          "name": "RejectsNegativeScore",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 191
+        },
+        {
+          "name": "RejectsNegativeCombo",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 196
+        },
+        {
+          "name": "RejectsAccuracyOutsideValidRange",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 201
+        },
+        {
+          "name": "AcceptsAccuracyAtRangeBoundaries",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/profile_test.cpp",
+          "line": 208
+        }
+      ]
+    },
+    {
+      "name": "GameSessionLifecycleTest",
+      "tests": 14,
+      "testsuite": [
+        {
+          "name": "InitialStateIsPreparing",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 42
+        },
+        {
+          "name": "CanStartFromPreparing",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 49
+        },
+        {
+          "name": "CannotPauseBeforeStarting",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 57
+        },
+        {
+          "name": "CannotResumeBeforeStarting",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 65
+        },
+        {
+          "name": "CannotFinishBeforeStarting",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 73
+        },
+        {
+          "name": "CannotStartTwice",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 81
+        },
+        {
+          "name": "CannotResumeWhilePlaying",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 91
+        },
+        {
+          "name": "CanPauseWhilePlaying",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 101
+        },
+        {
+          "name": "CannotPauseTwice",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 111
+        },
+        {
+          "name": "CanResumeAfterPausing",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 122
+        },
+        {
+          "name": "CannotResumeTwice",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 133
+        },
+        {
+          "name": "CanFinishWhilePlaying",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 145
+        },
+        {
+          "name": "CanFinishWhilePaused",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 155
+        },
+        {
+          "name": "CannotTransitionOutOfFinished",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 166
+        }
+      ]
+    },
+    {
+      "name": "GameSessionFailureTest",
+      "tests": 8,
+      "testsuite": [
+        {
+          "name": "RejectsNullSong",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 185
+        },
+        {
+          "name": "RejectsNegativePlaybackTime",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 190
+        },
+        {
+          "name": "RejectsBackwardPlaybackTime",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 200
+        },
+        {
+          "name": "RejectsInputWhilePreparing",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 212
+        },
+        {
+          "name": "RejectsInputWhilePaused",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 221
+        },
+        {
+          "name": "RejectsInputEarlierThanLastUpdate",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 234
+        },
+        {
+          "name": "RejectsNegativeInputTimestamp",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 246
+        },
+        {
+          "name": "AutomaticallyMissesUnhitNote",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/game_session_test.cpp",
+          "line": 251
+        }
+      ]
+    },
+    {
+      "name": "NoteJudgeMockTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "UsesInjectedJudgementAndScoringPolicies",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/note_judge_mock_test.cpp",
+          "line": 18
+        },
+        {
+          "name": "ResetsComboWhenJudgementIsMiss",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/note_judge_mock_test.cpp",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "name": "NoteFactoryTest",
+      "tests": 4,
+      "testsuite": [
+        {
+          "name": "CreatesTapNote",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/note_factory_test.cpp",
+          "line": 10
+        },
+        {
+          "name": "CreatesHoldNote",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/note_factory_test.cpp",
+          "line": 22
+        },
+        {
+          "name": "RejectsInvalidTapNote",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/note_factory_test.cpp",
+          "line": 40
+        },
+        {
+          "name": "RejectsInvalidHoldNote",
+          "file": "\/home\/async\/Documents\/CS_Folder\/COMPSCI\/3307\/Project_Qt\/A3-SeongminPark-Group75\/tests\/note_factory_test.cpp",
+          "line": 47
+        }
+      ]
+    }
+  ]
+}

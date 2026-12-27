@@ -1,0 +1,22 @@
+{
+    "playerName": "Player",
+    "results": [
+        {
+            "accuracy": 99.16801948051948,
+            "difficulty": "Hard",
+            "maxCombo": 1232,
+            "score": 1221750,
+            "songId": "vezzelix"
+        },
+        {
+            "accuracy": 94.1747572815534,
+            "difficulty": "Hard",
+            "maxCombo": 324,
+            "score": 1649000,
+            "songId": "chronomia"
+        }
+    ],
+    "unlockedSongs": [
+    ],
+    "version": 1
+}

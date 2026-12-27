@@ -1,0 +1,5 @@
+if(EXISTS "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_e3b0c442_tests.cmake")
+  include("/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_e3b0c442_tests.cmake")
+else()
+  add_test(rhythm_tests_NOT_BUILT rhythm_tests_NOT_BUILT)
+endif()

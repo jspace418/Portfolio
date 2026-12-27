@@ -1,0 +1,1901 @@
+Start testing: Dec 11 22:00 EST
+----------------------------------------------------------
+1/73 Testing: ChartParserTest.ParsesValidChartWithTapAndHoldNotes
+1/73 Test: ChartParserTest.ParsesValidChartWithTapAndHoldNotes
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ChartParserTest.ParsesValidChartWithTapAndHoldNotes" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ChartParserTest.ParsesValidChartWithTapAndHoldNotes" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ChartParserTest.ParsesValidChartWithTapAndHoldNotes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ChartParserTest
+[ RUN      ] ChartParserTest.ParsesValidChartWithTapAndHoldNotes
+[       OK ] ChartParserTest.ParsesValidChartWithTapAndHoldNotes (0 ms)
+[----------] 1 test from ChartParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"ChartParserTest.ParsesValidChartWithTapAndHoldNotes" end time: Dec 11 22:00 EST
+"ChartParserTest.ParsesValidChartWithTapAndHoldNotes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/73 Testing: ChartParserTest.RejectsInvalidLane
+2/73 Test: ChartParserTest.RejectsInvalidLane
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ChartParserTest.RejectsInvalidLane" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ChartParserTest.RejectsInvalidLane" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ChartParserTest.RejectsInvalidLane
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ChartParserTest
+[ RUN      ] ChartParserTest.RejectsInvalidLane
+[       OK ] ChartParserTest.RejectsInvalidLane (0 ms)
+[----------] 1 test from ChartParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ChartParserTest.RejectsInvalidLane" end time: Dec 11 22:00 EST
+"ChartParserTest.RejectsInvalidLane" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/73 Testing: ChartParserTest.RejectsNotesOutOfChronologicalOrder
+3/73 Test: ChartParserTest.RejectsNotesOutOfChronologicalOrder
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ChartParserTest.RejectsNotesOutOfChronologicalOrder" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ChartParserTest.RejectsNotesOutOfChronologicalOrder" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ChartParserTest.RejectsNotesOutOfChronologicalOrder
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ChartParserTest
+[ RUN      ] ChartParserTest.RejectsNotesOutOfChronologicalOrder
+[       OK ] ChartParserTest.RejectsNotesOutOfChronologicalOrder (0 ms)
+[----------] 1 test from ChartParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ChartParserTest.RejectsNotesOutOfChronologicalOrder" end time: Dec 11 22:00 EST
+"ChartParserTest.RejectsNotesOutOfChronologicalOrder" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/73 Testing: ChartParserTest.RejectsHoldWithZeroDuration
+4/73 Test: ChartParserTest.RejectsHoldWithZeroDuration
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ChartParserTest.RejectsHoldWithZeroDuration" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ChartParserTest.RejectsHoldWithZeroDuration" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ChartParserTest.RejectsHoldWithZeroDuration
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ChartParserTest
+[ RUN      ] ChartParserTest.RejectsHoldWithZeroDuration
+[       OK ] ChartParserTest.RejectsHoldWithZeroDuration (0 ms)
+[----------] 1 test from ChartParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ChartParserTest.RejectsHoldWithZeroDuration" end time: Dec 11 22:00 EST
+"ChartParserTest.RejectsHoldWithZeroDuration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/73 Testing: ChartParserTest.RejectsTapWithNonzeroDuration
+5/73 Test: ChartParserTest.RejectsTapWithNonzeroDuration
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ChartParserTest.RejectsTapWithNonzeroDuration" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ChartParserTest.RejectsTapWithNonzeroDuration" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ChartParserTest.RejectsTapWithNonzeroDuration
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ChartParserTest
+[ RUN      ] ChartParserTest.RejectsTapWithNonzeroDuration
+[       OK ] ChartParserTest.RejectsTapWithNonzeroDuration (0 ms)
+[----------] 1 test from ChartParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ChartParserTest.RejectsTapWithNonzeroDuration" end time: Dec 11 22:00 EST
+"ChartParserTest.RejectsTapWithNonzeroDuration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/73 Testing: ChartParserTest.RejectsUnsupportedLaneCount
+6/73 Test: ChartParserTest.RejectsUnsupportedLaneCount
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ChartParserTest.RejectsUnsupportedLaneCount" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ChartParserTest.RejectsUnsupportedLaneCount" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ChartParserTest.RejectsUnsupportedLaneCount
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ChartParserTest
+[ RUN      ] ChartParserTest.RejectsUnsupportedLaneCount
+[       OK ] ChartParserTest.RejectsUnsupportedLaneCount (0 ms)
+[----------] 1 test from ChartParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ChartParserTest.RejectsUnsupportedLaneCount" end time: Dec 11 22:00 EST
+"ChartParserTest.RejectsUnsupportedLaneCount" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/73 Testing: ChartParserTest.RejectsUnsupportedChartVersion
+7/73 Test: ChartParserTest.RejectsUnsupportedChartVersion
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ChartParserTest.RejectsUnsupportedChartVersion" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ChartParserTest.RejectsUnsupportedChartVersion" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ChartParserTest.RejectsUnsupportedChartVersion
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ChartParserTest
+[ RUN      ] ChartParserTest.RejectsUnsupportedChartVersion
+[       OK ] ChartParserTest.RejectsUnsupportedChartVersion (0 ms)
+[----------] 1 test from ChartParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ChartParserTest.RejectsUnsupportedChartVersion" end time: Dec 11 22:00 EST
+"ChartParserTest.RejectsUnsupportedChartVersion" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/73 Testing: ChartParserTest.RejectsMalformedNoteRow
+8/73 Test: ChartParserTest.RejectsMalformedNoteRow
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ChartParserTest.RejectsMalformedNoteRow" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ChartParserTest.RejectsMalformedNoteRow" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ChartParserTest.RejectsMalformedNoteRow
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ChartParserTest
+[ RUN      ] ChartParserTest.RejectsMalformedNoteRow
+[       OK ] ChartParserTest.RejectsMalformedNoteRow (0 ms)
+[----------] 1 test from ChartParserTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ChartParserTest.RejectsMalformedNoteRow" end time: Dec 11 22:00 EST
+"ChartParserTest.RejectsMalformedNoteRow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/73 Testing: JsonSaveStoreTest.SavesAndLoadsProfile
+9/73 Test: JsonSaveStoreTest.SavesAndLoadsProfile
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=JsonSaveStoreTest.SavesAndLoadsProfile" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"JsonSaveStoreTest.SavesAndLoadsProfile" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = JsonSaveStoreTest.SavesAndLoadsProfile
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from JsonSaveStoreTest
+[ RUN      ] JsonSaveStoreTest.SavesAndLoadsProfile
+[       OK ] JsonSaveStoreTest.SavesAndLoadsProfile (14 ms)
+[----------] 1 test from JsonSaveStoreTest (14 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (14 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"JsonSaveStoreTest.SavesAndLoadsProfile" end time: Dec 11 22:00 EST
+"JsonSaveStoreTest.SavesAndLoadsProfile" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/73 Testing: JsonSaveStoreTest.PreservesResultsForDifferentDifficulties
+10/73 Test: JsonSaveStoreTest.PreservesResultsForDifferentDifficulties
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=JsonSaveStoreTest.PreservesResultsForDifferentDifficulties" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"JsonSaveStoreTest.PreservesResultsForDifferentDifficulties" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = JsonSaveStoreTest.PreservesResultsForDifferentDifficulties
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from JsonSaveStoreTest
+[ RUN      ] JsonSaveStoreTest.PreservesResultsForDifferentDifficulties
+[       OK ] JsonSaveStoreTest.PreservesResultsForDifferentDifficulties (4 ms)
+[----------] 1 test from JsonSaveStoreTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"JsonSaveStoreTest.PreservesResultsForDifferentDifficulties" end time: Dec 11 22:00 EST
+"JsonSaveStoreTest.PreservesResultsForDifferentDifficulties" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/73 Testing: JsonSaveStoreTest.ReturnsNoProfileForUnknownPlayer
+11/73 Test: JsonSaveStoreTest.ReturnsNoProfileForUnknownPlayer
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=JsonSaveStoreTest.ReturnsNoProfileForUnknownPlayer" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"JsonSaveStoreTest.ReturnsNoProfileForUnknownPlayer" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = JsonSaveStoreTest.ReturnsNoProfileForUnknownPlayer
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from JsonSaveStoreTest
+[ RUN      ] JsonSaveStoreTest.ReturnsNoProfileForUnknownPlayer
+[       OK ] JsonSaveStoreTest.ReturnsNoProfileForUnknownPlayer (2 ms)
+[----------] 1 test from JsonSaveStoreTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"JsonSaveStoreTest.ReturnsNoProfileForUnknownPlayer" end time: Dec 11 22:00 EST
+"JsonSaveStoreTest.ReturnsNoProfileForUnknownPlayer" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/73 Testing: JsonSaveStoreTest.KeepsOnlyBestResultForEachDifficulty
+12/73 Test: JsonSaveStoreTest.KeepsOnlyBestResultForEachDifficulty
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=JsonSaveStoreTest.KeepsOnlyBestResultForEachDifficulty" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"JsonSaveStoreTest.KeepsOnlyBestResultForEachDifficulty" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = JsonSaveStoreTest.KeepsOnlyBestResultForEachDifficulty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from JsonSaveStoreTest
+[ RUN      ] JsonSaveStoreTest.KeepsOnlyBestResultForEachDifficulty
+[       OK ] JsonSaveStoreTest.KeepsOnlyBestResultForEachDifficulty (4 ms)
+[----------] 1 test from JsonSaveStoreTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"JsonSaveStoreTest.KeepsOnlyBestResultForEachDifficulty" end time: Dec 11 22:00 EST
+"JsonSaveStoreTest.KeepsOnlyBestResultForEachDifficulty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/73 Testing: NormalJudgementTest.JudgesPerfectWithin50Milliseconds
+13/73 Test: NormalJudgementTest.JudgesPerfectWithin50Milliseconds
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NormalJudgementTest.JudgesPerfectWithin50Milliseconds" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NormalJudgementTest.JudgesPerfectWithin50Milliseconds" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NormalJudgementTest.JudgesPerfectWithin50Milliseconds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NormalJudgementTest
+[ RUN      ] NormalJudgementTest.JudgesPerfectWithin50Milliseconds
+[       OK ] NormalJudgementTest.JudgesPerfectWithin50Milliseconds (0 ms)
+[----------] 1 test from NormalJudgementTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NormalJudgementTest.JudgesPerfectWithin50Milliseconds" end time: Dec 11 22:00 EST
+"NormalJudgementTest.JudgesPerfectWithin50Milliseconds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/73 Testing: NormalJudgementTest.JudgesGreatWithin75Milliseconds
+14/73 Test: NormalJudgementTest.JudgesGreatWithin75Milliseconds
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NormalJudgementTest.JudgesGreatWithin75Milliseconds" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NormalJudgementTest.JudgesGreatWithin75Milliseconds" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NormalJudgementTest.JudgesGreatWithin75Milliseconds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NormalJudgementTest
+[ RUN      ] NormalJudgementTest.JudgesGreatWithin75Milliseconds
+[       OK ] NormalJudgementTest.JudgesGreatWithin75Milliseconds (0 ms)
+[----------] 1 test from NormalJudgementTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NormalJudgementTest.JudgesGreatWithin75Milliseconds" end time: Dec 11 22:00 EST
+"NormalJudgementTest.JudgesGreatWithin75Milliseconds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/73 Testing: NormalJudgementTest.JudgesGoodWithin100Milliseconds
+15/73 Test: NormalJudgementTest.JudgesGoodWithin100Milliseconds
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NormalJudgementTest.JudgesGoodWithin100Milliseconds" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NormalJudgementTest.JudgesGoodWithin100Milliseconds" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NormalJudgementTest.JudgesGoodWithin100Milliseconds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NormalJudgementTest
+[ RUN      ] NormalJudgementTest.JudgesGoodWithin100Milliseconds
+[       OK ] NormalJudgementTest.JudgesGoodWithin100Milliseconds (0 ms)
+[----------] 1 test from NormalJudgementTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NormalJudgementTest.JudgesGoodWithin100Milliseconds" end time: Dec 11 22:00 EST
+"NormalJudgementTest.JudgesGoodWithin100Milliseconds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/73 Testing: NormalJudgementTest.JudgesMissOutside100Milliseconds
+16/73 Test: NormalJudgementTest.JudgesMissOutside100Milliseconds
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NormalJudgementTest.JudgesMissOutside100Milliseconds" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NormalJudgementTest.JudgesMissOutside100Milliseconds" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NormalJudgementTest.JudgesMissOutside100Milliseconds
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NormalJudgementTest
+[ RUN      ] NormalJudgementTest.JudgesMissOutside100Milliseconds
+[       OK ] NormalJudgementTest.JudgesMissOutside100Milliseconds (0 ms)
+[----------] 1 test from NormalJudgementTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NormalJudgementTest.JudgesMissOutside100Milliseconds" end time: Dec 11 22:00 EST
+"NormalJudgementTest.JudgesMissOutside100Milliseconds" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/73 Testing: StandardScoringPolicyTest.ReturnsCorrectPoints
+17/73 Test: StandardScoringPolicyTest.ReturnsCorrectPoints
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=StandardScoringPolicyTest.ReturnsCorrectPoints" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"StandardScoringPolicyTest.ReturnsCorrectPoints" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = StandardScoringPolicyTest.ReturnsCorrectPoints
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from StandardScoringPolicyTest
+[ RUN      ] StandardScoringPolicyTest.ReturnsCorrectPoints
+[       OK ] StandardScoringPolicyTest.ReturnsCorrectPoints (0 ms)
+[----------] 1 test from StandardScoringPolicyTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"StandardScoringPolicyTest.ReturnsCorrectPoints" end time: Dec 11 22:00 EST
+"StandardScoringPolicyTest.ReturnsCorrectPoints" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/73 Testing: NoteJudgeTest.AwardsPerfectPointsAndIncrementsCombo
+18/73 Test: NoteJudgeTest.AwardsPerfectPointsAndIncrementsCombo
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteJudgeTest.AwardsPerfectPointsAndIncrementsCombo" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteJudgeTest.AwardsPerfectPointsAndIncrementsCombo" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteJudgeTest.AwardsPerfectPointsAndIncrementsCombo
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteJudgeTest
+[ RUN      ] NoteJudgeTest.AwardsPerfectPointsAndIncrementsCombo
+[       OK ] NoteJudgeTest.AwardsPerfectPointsAndIncrementsCombo (0 ms)
+[----------] 1 test from NoteJudgeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NoteJudgeTest.AwardsPerfectPointsAndIncrementsCombo" end time: Dec 11 22:00 EST
+"NoteJudgeTest.AwardsPerfectPointsAndIncrementsCombo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/73 Testing: NoteJudgeTest.HandlesEarlyAndLateInputs
+19/73 Test: NoteJudgeTest.HandlesEarlyAndLateInputs
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteJudgeTest.HandlesEarlyAndLateInputs" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteJudgeTest.HandlesEarlyAndLateInputs" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteJudgeTest.HandlesEarlyAndLateInputs
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteJudgeTest
+[ RUN      ] NoteJudgeTest.HandlesEarlyAndLateInputs
+[       OK ] NoteJudgeTest.HandlesEarlyAndLateInputs (0 ms)
+[----------] 1 test from NoteJudgeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NoteJudgeTest.HandlesEarlyAndLateInputs" end time: Dec 11 22:00 EST
+"NoteJudgeTest.HandlesEarlyAndLateInputs" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/73 Testing: NoteJudgeTest.AddsCorrectPointsForEachJudgement
+20/73 Test: NoteJudgeTest.AddsCorrectPointsForEachJudgement
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteJudgeTest.AddsCorrectPointsForEachJudgement" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteJudgeTest.AddsCorrectPointsForEachJudgement" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteJudgeTest.AddsCorrectPointsForEachJudgement
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteJudgeTest
+[ RUN      ] NoteJudgeTest.AddsCorrectPointsForEachJudgement
+[       OK ] NoteJudgeTest.AddsCorrectPointsForEachJudgement (0 ms)
+[----------] 1 test from NoteJudgeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NoteJudgeTest.AddsCorrectPointsForEachJudgement" end time: Dec 11 22:00 EST
+"NoteJudgeTest.AddsCorrectPointsForEachJudgement" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/73 Testing: NoteJudgeTest.MissAddsNoPointsAndResetsCombo
+21/73 Test: NoteJudgeTest.MissAddsNoPointsAndResetsCombo
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteJudgeTest.MissAddsNoPointsAndResetsCombo" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteJudgeTest.MissAddsNoPointsAndResetsCombo" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteJudgeTest.MissAddsNoPointsAndResetsCombo
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteJudgeTest
+[ RUN      ] NoteJudgeTest.MissAddsNoPointsAndResetsCombo
+[       OK ] NoteJudgeTest.MissAddsNoPointsAndResetsCombo (0 ms)
+[----------] 1 test from NoteJudgeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NoteJudgeTest.MissAddsNoPointsAndResetsCombo" end time: Dec 11 22:00 EST
+"NoteJudgeTest.MissAddsNoPointsAndResetsCombo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/73 Testing: NoteJudgeTest.HandlesNegativeTimingDifference
+22/73 Test: NoteJudgeTest.HandlesNegativeTimingDifference
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteJudgeTest.HandlesNegativeTimingDifference" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteJudgeTest.HandlesNegativeTimingDifference" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteJudgeTest.HandlesNegativeTimingDifference
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteJudgeTest
+[ RUN      ] NoteJudgeTest.HandlesNegativeTimingDifference
+[       OK ] NoteJudgeTest.HandlesNegativeTimingDifference (0 ms)
+[----------] 1 test from NoteJudgeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NoteJudgeTest.HandlesNegativeTimingDifference" end time: Dec 11 22:00 EST
+"NoteJudgeTest.HandlesNegativeTimingDifference" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/73 Testing: NoteJudgeTest.HandlesExtremeTimingDifferences
+23/73 Test: NoteJudgeTest.HandlesExtremeTimingDifferences
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteJudgeTest.HandlesExtremeTimingDifferences" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteJudgeTest.HandlesExtremeTimingDifferences" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteJudgeTest.HandlesExtremeTimingDifferences
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteJudgeTest
+[ RUN      ] NoteJudgeTest.HandlesExtremeTimingDifferences
+[       OK ] NoteJudgeTest.HandlesExtremeTimingDifferences (0 ms)
+[----------] 1 test from NoteJudgeTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"NoteJudgeTest.HandlesExtremeTimingDifferences" end time: Dec 11 22:00 EST
+"NoteJudgeTest.HandlesExtremeTimingDifferences" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/73 Testing: NoteJudgeValidationTest.RejectsNullJudgementPolicy
+24/73 Test: NoteJudgeValidationTest.RejectsNullJudgementPolicy
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteJudgeValidationTest.RejectsNullJudgementPolicy" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteJudgeValidationTest.RejectsNullJudgementPolicy" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteJudgeValidationTest.RejectsNullJudgementPolicy
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteJudgeValidationTest
+[ RUN      ] NoteJudgeValidationTest.RejectsNullJudgementPolicy
+[       OK ] NoteJudgeValidationTest.RejectsNullJudgementPolicy (0 ms)
+[----------] 1 test from NoteJudgeValidationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"NoteJudgeValidationTest.RejectsNullJudgementPolicy" end time: Dec 11 22:00 EST
+"NoteJudgeValidationTest.RejectsNullJudgementPolicy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/73 Testing: NoteJudgeValidationTest.RejectsNullScoringPolicy
+25/73 Test: NoteJudgeValidationTest.RejectsNullScoringPolicy
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteJudgeValidationTest.RejectsNullScoringPolicy" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteJudgeValidationTest.RejectsNullScoringPolicy" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteJudgeValidationTest.RejectsNullScoringPolicy
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteJudgeValidationTest
+[ RUN      ] NoteJudgeValidationTest.RejectsNullScoringPolicy
+[       OK ] NoteJudgeValidationTest.RejectsNullScoringPolicy (0 ms)
+[----------] 1 test from NoteJudgeValidationTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NoteJudgeValidationTest.RejectsNullScoringPolicy" end time: Dec 11 22:00 EST
+"NoteJudgeValidationTest.RejectsNullScoringPolicy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/73 Testing: ScoreTest.IgnoresZeroAndNegativePoints
+26/73 Test: ScoreTest.IgnoresZeroAndNegativePoints
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ScoreTest.IgnoresZeroAndNegativePoints" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ScoreTest.IgnoresZeroAndNegativePoints" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ScoreTest.IgnoresZeroAndNegativePoints
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ScoreTest
+[ RUN      ] ScoreTest.IgnoresZeroAndNegativePoints
+[       OK ] ScoreTest.IgnoresZeroAndNegativePoints (0 ms)
+[----------] 1 test from ScoreTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ScoreTest.IgnoresZeroAndNegativePoints" end time: Dec 11 22:00 EST
+"ScoreTest.IgnoresZeroAndNegativePoints" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/73 Testing: ComboTest.TracksCurrentAndMaximumCombo
+27/73 Test: ComboTest.TracksCurrentAndMaximumCombo
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ComboTest.TracksCurrentAndMaximumCombo" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ComboTest.TracksCurrentAndMaximumCombo" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ComboTest.TracksCurrentAndMaximumCombo
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ComboTest
+[ RUN      ] ComboTest.TracksCurrentAndMaximumCombo
+[       OK ] ComboTest.TracksCurrentAndMaximumCombo (0 ms)
+[----------] 1 test from ComboTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ComboTest.TracksCurrentAndMaximumCombo" end time: Dec 11 22:00 EST
+"ComboTest.TracksCurrentAndMaximumCombo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/73 Testing: ProfileTest.CreatesProfileWithPlayerName
+28/73 Test: ProfileTest.CreatesProfileWithPlayerName
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ProfileTest.CreatesProfileWithPlayerName" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ProfileTest.CreatesProfileWithPlayerName" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProfileTest.CreatesProfileWithPlayerName
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProfileTest
+[ RUN      ] ProfileTest.CreatesProfileWithPlayerName
+[       OK ] ProfileTest.CreatesProfileWithPlayerName (0 ms)
+[----------] 1 test from ProfileTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ProfileTest.CreatesProfileWithPlayerName" end time: Dec 11 22:00 EST
+"ProfileTest.CreatesProfileWithPlayerName" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/73 Testing: ProfileTest.RejectsEmptyPlayerName
+29/73 Test: ProfileTest.RejectsEmptyPlayerName
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ProfileTest.RejectsEmptyPlayerName" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ProfileTest.RejectsEmptyPlayerName" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProfileTest.RejectsEmptyPlayerName
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProfileTest
+[ RUN      ] ProfileTest.RejectsEmptyPlayerName
+[       OK ] ProfileTest.RejectsEmptyPlayerName (0 ms)
+[----------] 1 test from ProfileTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ProfileTest.RejectsEmptyPlayerName" end time: Dec 11 22:00 EST
+"ProfileTest.RejectsEmptyPlayerName" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/73 Testing: ProfileTest.UnlocksSong
+30/73 Test: ProfileTest.UnlocksSong
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ProfileTest.UnlocksSong" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ProfileTest.UnlocksSong" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProfileTest.UnlocksSong
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProfileTest
+[ RUN      ] ProfileTest.UnlocksSong
+[       OK ] ProfileTest.UnlocksSong (0 ms)
+[----------] 1 test from ProfileTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ProfileTest.UnlocksSong" end time: Dec 11 22:00 EST
+"ProfileTest.UnlocksSong" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/73 Testing: ProfileTest.DoesNotUnlockEmptySongId
+31/73 Test: ProfileTest.DoesNotUnlockEmptySongId
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ProfileTest.DoesNotUnlockEmptySongId" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ProfileTest.DoesNotUnlockEmptySongId" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProfileTest.DoesNotUnlockEmptySongId
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProfileTest
+[ RUN      ] ProfileTest.DoesNotUnlockEmptySongId
+[       OK ] ProfileTest.DoesNotUnlockEmptySongId (0 ms)
+[----------] 1 test from ProfileTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ProfileTest.DoesNotUnlockEmptySongId" end time: Dec 11 22:00 EST
+"ProfileTest.DoesNotUnlockEmptySongId" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/73 Testing: ProfileTest.DoesNotDuplicateUnlockedSongs
+32/73 Test: ProfileTest.DoesNotDuplicateUnlockedSongs
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ProfileTest.DoesNotDuplicateUnlockedSongs" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ProfileTest.DoesNotDuplicateUnlockedSongs" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProfileTest.DoesNotDuplicateUnlockedSongs
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProfileTest
+[ RUN      ] ProfileTest.DoesNotDuplicateUnlockedSongs
+[       OK ] ProfileTest.DoesNotDuplicateUnlockedSongs (0 ms)
+[----------] 1 test from ProfileTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ProfileTest.DoesNotDuplicateUnlockedSongs" end time: Dec 11 22:00 EST
+"ProfileTest.DoesNotDuplicateUnlockedSongs" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/73 Testing: ProfileTest.AddsAndRetrievesResult
+33/73 Test: ProfileTest.AddsAndRetrievesResult
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ProfileTest.AddsAndRetrievesResult" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ProfileTest.AddsAndRetrievesResult" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProfileTest.AddsAndRetrievesResult
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProfileTest
+[ RUN      ] ProfileTest.AddsAndRetrievesResult
+[       OK ] ProfileTest.AddsAndRetrievesResult (0 ms)
+[----------] 1 test from ProfileTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ProfileTest.AddsAndRetrievesResult" end time: Dec 11 22:00 EST
+"ProfileTest.AddsAndRetrievesResult" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/73 Testing: ProfileTest.ReturnsNullptrForMissingResult
+34/73 Test: ProfileTest.ReturnsNullptrForMissingResult
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ProfileTest.ReturnsNullptrForMissingResult" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ProfileTest.ReturnsNullptrForMissingResult" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProfileTest.ReturnsNullptrForMissingResult
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProfileTest
+[ RUN      ] ProfileTest.ReturnsNullptrForMissingResult
+[       OK ] ProfileTest.ReturnsNullptrForMissingResult (0 ms)
+[----------] 1 test from ProfileTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ProfileTest.ReturnsNullptrForMissingResult" end time: Dec 11 22:00 EST
+"ProfileTest.ReturnsNullptrForMissingResult" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/73 Testing: ProfileTest.StoresResultsForDifferentSongs
+35/73 Test: ProfileTest.StoresResultsForDifferentSongs
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ProfileTest.StoresResultsForDifferentSongs" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ProfileTest.StoresResultsForDifferentSongs" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProfileTest.StoresResultsForDifferentSongs
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProfileTest
+[ RUN      ] ProfileTest.StoresResultsForDifferentSongs
+[       OK ] ProfileTest.StoresResultsForDifferentSongs (0 ms)
+[----------] 1 test from ProfileTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ProfileTest.StoresResultsForDifferentSongs" end time: Dec 11 22:00 EST
+"ProfileTest.StoresResultsForDifferentSongs" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/73 Testing: ProfileTest.StoresResultsForDifferentDifficulties
+36/73 Test: ProfileTest.StoresResultsForDifferentDifficulties
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ProfileTest.StoresResultsForDifferentDifficulties" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ProfileTest.StoresResultsForDifferentDifficulties" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProfileTest.StoresResultsForDifferentDifficulties
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProfileTest
+[ RUN      ] ProfileTest.StoresResultsForDifferentDifficulties
+[       OK ] ProfileTest.StoresResultsForDifferentDifficulties (0 ms)
+[----------] 1 test from ProfileTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ProfileTest.StoresResultsForDifferentDifficulties" end time: Dec 11 22:00 EST
+"ProfileTest.StoresResultsForDifferentDifficulties" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/73 Testing: ProfileTest.ReplacesExistingResultWithHigherScore
+37/73 Test: ProfileTest.ReplacesExistingResultWithHigherScore
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ProfileTest.ReplacesExistingResultWithHigherScore" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ProfileTest.ReplacesExistingResultWithHigherScore" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProfileTest.ReplacesExistingResultWithHigherScore
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProfileTest
+[ RUN      ] ProfileTest.ReplacesExistingResultWithHigherScore
+[       OK ] ProfileTest.ReplacesExistingResultWithHigherScore (0 ms)
+[----------] 1 test from ProfileTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ProfileTest.ReplacesExistingResultWithHigherScore" end time: Dec 11 22:00 EST
+"ProfileTest.ReplacesExistingResultWithHigherScore" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/73 Testing: ProfileTest.KeepsExistingResultWhenNewScoreIsLower
+38/73 Test: ProfileTest.KeepsExistingResultWhenNewScoreIsLower
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ProfileTest.KeepsExistingResultWhenNewScoreIsLower" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ProfileTest.KeepsExistingResultWhenNewScoreIsLower" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProfileTest.KeepsExistingResultWhenNewScoreIsLower
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProfileTest
+[ RUN      ] ProfileTest.KeepsExistingResultWhenNewScoreIsLower
+[       OK ] ProfileTest.KeepsExistingResultWhenNewScoreIsLower (0 ms)
+[----------] 1 test from ProfileTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ProfileTest.KeepsExistingResultWhenNewScoreIsLower" end time: Dec 11 22:00 EST
+"ProfileTest.KeepsExistingResultWhenNewScoreIsLower" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/73 Testing: ProfileTest.KeepsExistingResultWhenNewScoreIsEqual
+39/73 Test: ProfileTest.KeepsExistingResultWhenNewScoreIsEqual
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=ProfileTest.KeepsExistingResultWhenNewScoreIsEqual" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"ProfileTest.KeepsExistingResultWhenNewScoreIsEqual" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ProfileTest.KeepsExistingResultWhenNewScoreIsEqual
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ProfileTest
+[ RUN      ] ProfileTest.KeepsExistingResultWhenNewScoreIsEqual
+[       OK ] ProfileTest.KeepsExistingResultWhenNewScoreIsEqual (0 ms)
+[----------] 1 test from ProfileTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"ProfileTest.KeepsExistingResultWhenNewScoreIsEqual" end time: Dec 11 22:00 EST
+"ProfileTest.KeepsExistingResultWhenNewScoreIsEqual" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/73 Testing: SongResultTest.RejectsEmptySongId
+40/73 Test: SongResultTest.RejectsEmptySongId
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=SongResultTest.RejectsEmptySongId" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"SongResultTest.RejectsEmptySongId" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = SongResultTest.RejectsEmptySongId
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SongResultTest
+[ RUN      ] SongResultTest.RejectsEmptySongId
+[       OK ] SongResultTest.RejectsEmptySongId (0 ms)
+[----------] 1 test from SongResultTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SongResultTest.RejectsEmptySongId" end time: Dec 11 22:00 EST
+"SongResultTest.RejectsEmptySongId" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/73 Testing: SongResultTest.RejectsEmptyDifficulty
+41/73 Test: SongResultTest.RejectsEmptyDifficulty
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=SongResultTest.RejectsEmptyDifficulty" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"SongResultTest.RejectsEmptyDifficulty" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = SongResultTest.RejectsEmptyDifficulty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SongResultTest
+[ RUN      ] SongResultTest.RejectsEmptyDifficulty
+[       OK ] SongResultTest.RejectsEmptyDifficulty (0 ms)
+[----------] 1 test from SongResultTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SongResultTest.RejectsEmptyDifficulty" end time: Dec 11 22:00 EST
+"SongResultTest.RejectsEmptyDifficulty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/73 Testing: SongResultTest.RejectsNegativeScore
+42/73 Test: SongResultTest.RejectsNegativeScore
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=SongResultTest.RejectsNegativeScore" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"SongResultTest.RejectsNegativeScore" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = SongResultTest.RejectsNegativeScore
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SongResultTest
+[ RUN      ] SongResultTest.RejectsNegativeScore
+[       OK ] SongResultTest.RejectsNegativeScore (0 ms)
+[----------] 1 test from SongResultTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SongResultTest.RejectsNegativeScore" end time: Dec 11 22:00 EST
+"SongResultTest.RejectsNegativeScore" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/73 Testing: SongResultTest.RejectsNegativeCombo
+43/73 Test: SongResultTest.RejectsNegativeCombo
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=SongResultTest.RejectsNegativeCombo" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"SongResultTest.RejectsNegativeCombo" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = SongResultTest.RejectsNegativeCombo
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SongResultTest
+[ RUN      ] SongResultTest.RejectsNegativeCombo
+[       OK ] SongResultTest.RejectsNegativeCombo (0 ms)
+[----------] 1 test from SongResultTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SongResultTest.RejectsNegativeCombo" end time: Dec 11 22:00 EST
+"SongResultTest.RejectsNegativeCombo" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/73 Testing: SongResultTest.RejectsAccuracyOutsideValidRange
+44/73 Test: SongResultTest.RejectsAccuracyOutsideValidRange
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=SongResultTest.RejectsAccuracyOutsideValidRange" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"SongResultTest.RejectsAccuracyOutsideValidRange" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = SongResultTest.RejectsAccuracyOutsideValidRange
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SongResultTest
+[ RUN      ] SongResultTest.RejectsAccuracyOutsideValidRange
+[       OK ] SongResultTest.RejectsAccuracyOutsideValidRange (0 ms)
+[----------] 1 test from SongResultTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"SongResultTest.RejectsAccuracyOutsideValidRange" end time: Dec 11 22:00 EST
+"SongResultTest.RejectsAccuracyOutsideValidRange" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/73 Testing: SongResultTest.AcceptsAccuracyAtRangeBoundaries
+45/73 Test: SongResultTest.AcceptsAccuracyAtRangeBoundaries
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=SongResultTest.AcceptsAccuracyAtRangeBoundaries" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"SongResultTest.AcceptsAccuracyAtRangeBoundaries" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = SongResultTest.AcceptsAccuracyAtRangeBoundaries
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from SongResultTest
+[ RUN      ] SongResultTest.AcceptsAccuracyAtRangeBoundaries
+[       OK ] SongResultTest.AcceptsAccuracyAtRangeBoundaries (0 ms)
+[----------] 1 test from SongResultTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"SongResultTest.AcceptsAccuracyAtRangeBoundaries" end time: Dec 11 22:00 EST
+"SongResultTest.AcceptsAccuracyAtRangeBoundaries" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/73 Testing: GameSessionLifecycleTest.InitialStateIsPreparing
+46/73 Test: GameSessionLifecycleTest.InitialStateIsPreparing
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.InitialStateIsPreparing" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.InitialStateIsPreparing" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.InitialStateIsPreparing
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.InitialStateIsPreparing
+[       OK ] GameSessionLifecycleTest.InitialStateIsPreparing (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.InitialStateIsPreparing" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.InitialStateIsPreparing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/73 Testing: GameSessionLifecycleTest.CanStartFromPreparing
+47/73 Test: GameSessionLifecycleTest.CanStartFromPreparing
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CanStartFromPreparing" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CanStartFromPreparing" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CanStartFromPreparing
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CanStartFromPreparing
+[       OK ] GameSessionLifecycleTest.CanStartFromPreparing (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CanStartFromPreparing" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CanStartFromPreparing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/73 Testing: GameSessionLifecycleTest.CannotPauseBeforeStarting
+48/73 Test: GameSessionLifecycleTest.CannotPauseBeforeStarting
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CannotPauseBeforeStarting" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CannotPauseBeforeStarting" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CannotPauseBeforeStarting
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CannotPauseBeforeStarting
+[       OK ] GameSessionLifecycleTest.CannotPauseBeforeStarting (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CannotPauseBeforeStarting" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CannotPauseBeforeStarting" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/73 Testing: GameSessionLifecycleTest.CannotResumeBeforeStarting
+49/73 Test: GameSessionLifecycleTest.CannotResumeBeforeStarting
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CannotResumeBeforeStarting" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CannotResumeBeforeStarting" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CannotResumeBeforeStarting
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CannotResumeBeforeStarting
+[       OK ] GameSessionLifecycleTest.CannotResumeBeforeStarting (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CannotResumeBeforeStarting" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CannotResumeBeforeStarting" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/73 Testing: GameSessionLifecycleTest.CannotFinishBeforeStarting
+50/73 Test: GameSessionLifecycleTest.CannotFinishBeforeStarting
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CannotFinishBeforeStarting" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CannotFinishBeforeStarting" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CannotFinishBeforeStarting
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CannotFinishBeforeStarting
+[       OK ] GameSessionLifecycleTest.CannotFinishBeforeStarting (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CannotFinishBeforeStarting" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CannotFinishBeforeStarting" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/73 Testing: GameSessionLifecycleTest.CannotStartTwice
+51/73 Test: GameSessionLifecycleTest.CannotStartTwice
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CannotStartTwice" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CannotStartTwice" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CannotStartTwice
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CannotStartTwice
+[       OK ] GameSessionLifecycleTest.CannotStartTwice (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CannotStartTwice" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CannotStartTwice" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/73 Testing: GameSessionLifecycleTest.CannotResumeWhilePlaying
+52/73 Test: GameSessionLifecycleTest.CannotResumeWhilePlaying
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CannotResumeWhilePlaying" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CannotResumeWhilePlaying" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CannotResumeWhilePlaying
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CannotResumeWhilePlaying
+[       OK ] GameSessionLifecycleTest.CannotResumeWhilePlaying (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CannotResumeWhilePlaying" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CannotResumeWhilePlaying" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/73 Testing: GameSessionLifecycleTest.CanPauseWhilePlaying
+53/73 Test: GameSessionLifecycleTest.CanPauseWhilePlaying
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CanPauseWhilePlaying" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CanPauseWhilePlaying" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CanPauseWhilePlaying
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CanPauseWhilePlaying
+[       OK ] GameSessionLifecycleTest.CanPauseWhilePlaying (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CanPauseWhilePlaying" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CanPauseWhilePlaying" time elapsed: 00:00:00
+----------------------------------------------------------
+
+54/73 Testing: GameSessionLifecycleTest.CannotPauseTwice
+54/73 Test: GameSessionLifecycleTest.CannotPauseTwice
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CannotPauseTwice" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CannotPauseTwice" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CannotPauseTwice
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CannotPauseTwice
+[       OK ] GameSessionLifecycleTest.CannotPauseTwice (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CannotPauseTwice" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CannotPauseTwice" time elapsed: 00:00:00
+----------------------------------------------------------
+
+55/73 Testing: GameSessionLifecycleTest.CanResumeAfterPausing
+55/73 Test: GameSessionLifecycleTest.CanResumeAfterPausing
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CanResumeAfterPausing" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CanResumeAfterPausing" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CanResumeAfterPausing
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CanResumeAfterPausing
+[       OK ] GameSessionLifecycleTest.CanResumeAfterPausing (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CanResumeAfterPausing" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CanResumeAfterPausing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+56/73 Testing: GameSessionLifecycleTest.CannotResumeTwice
+56/73 Test: GameSessionLifecycleTest.CannotResumeTwice
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CannotResumeTwice" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CannotResumeTwice" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CannotResumeTwice
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CannotResumeTwice
+[       OK ] GameSessionLifecycleTest.CannotResumeTwice (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CannotResumeTwice" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CannotResumeTwice" time elapsed: 00:00:00
+----------------------------------------------------------
+
+57/73 Testing: GameSessionLifecycleTest.CanFinishWhilePlaying
+57/73 Test: GameSessionLifecycleTest.CanFinishWhilePlaying
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CanFinishWhilePlaying" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CanFinishWhilePlaying" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CanFinishWhilePlaying
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CanFinishWhilePlaying
+[       OK ] GameSessionLifecycleTest.CanFinishWhilePlaying (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CanFinishWhilePlaying" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CanFinishWhilePlaying" time elapsed: 00:00:00
+----------------------------------------------------------
+
+58/73 Testing: GameSessionLifecycleTest.CanFinishWhilePaused
+58/73 Test: GameSessionLifecycleTest.CanFinishWhilePaused
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CanFinishWhilePaused" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CanFinishWhilePaused" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CanFinishWhilePaused
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CanFinishWhilePaused
+[       OK ] GameSessionLifecycleTest.CanFinishWhilePaused (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CanFinishWhilePaused" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CanFinishWhilePaused" time elapsed: 00:00:00
+----------------------------------------------------------
+
+59/73 Testing: GameSessionLifecycleTest.CannotTransitionOutOfFinished
+59/73 Test: GameSessionLifecycleTest.CannotTransitionOutOfFinished
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionLifecycleTest.CannotTransitionOutOfFinished" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionLifecycleTest.CannotTransitionOutOfFinished" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionLifecycleTest.CannotTransitionOutOfFinished
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionLifecycleTest
+[ RUN      ] GameSessionLifecycleTest.CannotTransitionOutOfFinished
+[       OK ] GameSessionLifecycleTest.CannotTransitionOutOfFinished (0 ms)
+[----------] 1 test from GameSessionLifecycleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionLifecycleTest.CannotTransitionOutOfFinished" end time: Dec 11 22:00 EST
+"GameSessionLifecycleTest.CannotTransitionOutOfFinished" time elapsed: 00:00:00
+----------------------------------------------------------
+
+60/73 Testing: GameSessionFailureTest.RejectsNullSong
+60/73 Test: GameSessionFailureTest.RejectsNullSong
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionFailureTest.RejectsNullSong" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionFailureTest.RejectsNullSong" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionFailureTest.RejectsNullSong
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionFailureTest
+[ RUN      ] GameSessionFailureTest.RejectsNullSong
+[       OK ] GameSessionFailureTest.RejectsNullSong (0 ms)
+[----------] 1 test from GameSessionFailureTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionFailureTest.RejectsNullSong" end time: Dec 11 22:00 EST
+"GameSessionFailureTest.RejectsNullSong" time elapsed: 00:00:00
+----------------------------------------------------------
+
+61/73 Testing: GameSessionFailureTest.RejectsNegativePlaybackTime
+61/73 Test: GameSessionFailureTest.RejectsNegativePlaybackTime
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionFailureTest.RejectsNegativePlaybackTime" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionFailureTest.RejectsNegativePlaybackTime" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionFailureTest.RejectsNegativePlaybackTime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionFailureTest
+[ RUN      ] GameSessionFailureTest.RejectsNegativePlaybackTime
+[       OK ] GameSessionFailureTest.RejectsNegativePlaybackTime (0 ms)
+[----------] 1 test from GameSessionFailureTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionFailureTest.RejectsNegativePlaybackTime" end time: Dec 11 22:00 EST
+"GameSessionFailureTest.RejectsNegativePlaybackTime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+62/73 Testing: GameSessionFailureTest.RejectsBackwardPlaybackTime
+62/73 Test: GameSessionFailureTest.RejectsBackwardPlaybackTime
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionFailureTest.RejectsBackwardPlaybackTime" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionFailureTest.RejectsBackwardPlaybackTime" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionFailureTest.RejectsBackwardPlaybackTime
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionFailureTest
+[ RUN      ] GameSessionFailureTest.RejectsBackwardPlaybackTime
+[       OK ] GameSessionFailureTest.RejectsBackwardPlaybackTime (0 ms)
+[----------] 1 test from GameSessionFailureTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionFailureTest.RejectsBackwardPlaybackTime" end time: Dec 11 22:00 EST
+"GameSessionFailureTest.RejectsBackwardPlaybackTime" time elapsed: 00:00:00
+----------------------------------------------------------
+
+63/73 Testing: GameSessionFailureTest.RejectsInputWhilePreparing
+63/73 Test: GameSessionFailureTest.RejectsInputWhilePreparing
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionFailureTest.RejectsInputWhilePreparing" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionFailureTest.RejectsInputWhilePreparing" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionFailureTest.RejectsInputWhilePreparing
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionFailureTest
+[ RUN      ] GameSessionFailureTest.RejectsInputWhilePreparing
+[       OK ] GameSessionFailureTest.RejectsInputWhilePreparing (0 ms)
+[----------] 1 test from GameSessionFailureTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionFailureTest.RejectsInputWhilePreparing" end time: Dec 11 22:00 EST
+"GameSessionFailureTest.RejectsInputWhilePreparing" time elapsed: 00:00:00
+----------------------------------------------------------
+
+64/73 Testing: GameSessionFailureTest.RejectsInputWhilePaused
+64/73 Test: GameSessionFailureTest.RejectsInputWhilePaused
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionFailureTest.RejectsInputWhilePaused" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionFailureTest.RejectsInputWhilePaused" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionFailureTest.RejectsInputWhilePaused
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionFailureTest
+[ RUN      ] GameSessionFailureTest.RejectsInputWhilePaused
+[       OK ] GameSessionFailureTest.RejectsInputWhilePaused (0 ms)
+[----------] 1 test from GameSessionFailureTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionFailureTest.RejectsInputWhilePaused" end time: Dec 11 22:00 EST
+"GameSessionFailureTest.RejectsInputWhilePaused" time elapsed: 00:00:00
+----------------------------------------------------------
+
+65/73 Testing: GameSessionFailureTest.RejectsInputEarlierThanLastUpdate
+65/73 Test: GameSessionFailureTest.RejectsInputEarlierThanLastUpdate
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionFailureTest.RejectsInputEarlierThanLastUpdate" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionFailureTest.RejectsInputEarlierThanLastUpdate" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionFailureTest.RejectsInputEarlierThanLastUpdate
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionFailureTest
+[ RUN      ] GameSessionFailureTest.RejectsInputEarlierThanLastUpdate
+[       OK ] GameSessionFailureTest.RejectsInputEarlierThanLastUpdate (0 ms)
+[----------] 1 test from GameSessionFailureTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionFailureTest.RejectsInputEarlierThanLastUpdate" end time: Dec 11 22:00 EST
+"GameSessionFailureTest.RejectsInputEarlierThanLastUpdate" time elapsed: 00:00:00
+----------------------------------------------------------
+
+66/73 Testing: GameSessionFailureTest.RejectsNegativeInputTimestamp
+66/73 Test: GameSessionFailureTest.RejectsNegativeInputTimestamp
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionFailureTest.RejectsNegativeInputTimestamp" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionFailureTest.RejectsNegativeInputTimestamp" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionFailureTest.RejectsNegativeInputTimestamp
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionFailureTest
+[ RUN      ] GameSessionFailureTest.RejectsNegativeInputTimestamp
+[       OK ] GameSessionFailureTest.RejectsNegativeInputTimestamp (0 ms)
+[----------] 1 test from GameSessionFailureTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionFailureTest.RejectsNegativeInputTimestamp" end time: Dec 11 22:00 EST
+"GameSessionFailureTest.RejectsNegativeInputTimestamp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+67/73 Testing: GameSessionFailureTest.AutomaticallyMissesUnhitNote
+67/73 Test: GameSessionFailureTest.AutomaticallyMissesUnhitNote
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=GameSessionFailureTest.AutomaticallyMissesUnhitNote" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"GameSessionFailureTest.AutomaticallyMissesUnhitNote" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = GameSessionFailureTest.AutomaticallyMissesUnhitNote
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GameSessionFailureTest
+[ RUN      ] GameSessionFailureTest.AutomaticallyMissesUnhitNote
+[       OK ] GameSessionFailureTest.AutomaticallyMissesUnhitNote (0 ms)
+[----------] 1 test from GameSessionFailureTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"GameSessionFailureTest.AutomaticallyMissesUnhitNote" end time: Dec 11 22:00 EST
+"GameSessionFailureTest.AutomaticallyMissesUnhitNote" time elapsed: 00:00:00
+----------------------------------------------------------
+
+68/73 Testing: NoteJudgeMockTest.UsesInjectedJudgementAndScoringPolicies
+68/73 Test: NoteJudgeMockTest.UsesInjectedJudgementAndScoringPolicies
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteJudgeMockTest.UsesInjectedJudgementAndScoringPolicies" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteJudgeMockTest.UsesInjectedJudgementAndScoringPolicies" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteJudgeMockTest.UsesInjectedJudgementAndScoringPolicies
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteJudgeMockTest
+[ RUN      ] NoteJudgeMockTest.UsesInjectedJudgementAndScoringPolicies
+[       OK ] NoteJudgeMockTest.UsesInjectedJudgementAndScoringPolicies (0 ms)
+[----------] 1 test from NoteJudgeMockTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NoteJudgeMockTest.UsesInjectedJudgementAndScoringPolicies" end time: Dec 11 22:00 EST
+"NoteJudgeMockTest.UsesInjectedJudgementAndScoringPolicies" time elapsed: 00:00:00
+----------------------------------------------------------
+
+69/73 Testing: NoteJudgeMockTest.ResetsComboWhenJudgementIsMiss
+69/73 Test: NoteJudgeMockTest.ResetsComboWhenJudgementIsMiss
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteJudgeMockTest.ResetsComboWhenJudgementIsMiss" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteJudgeMockTest.ResetsComboWhenJudgementIsMiss" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteJudgeMockTest.ResetsComboWhenJudgementIsMiss
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteJudgeMockTest
+[ RUN      ] NoteJudgeMockTest.ResetsComboWhenJudgementIsMiss
+[       OK ] NoteJudgeMockTest.ResetsComboWhenJudgementIsMiss (0 ms)
+[----------] 1 test from NoteJudgeMockTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NoteJudgeMockTest.ResetsComboWhenJudgementIsMiss" end time: Dec 11 22:00 EST
+"NoteJudgeMockTest.ResetsComboWhenJudgementIsMiss" time elapsed: 00:00:00
+----------------------------------------------------------
+
+70/73 Testing: NoteFactoryTest.CreatesTapNote
+70/73 Test: NoteFactoryTest.CreatesTapNote
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteFactoryTest.CreatesTapNote" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteFactoryTest.CreatesTapNote" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteFactoryTest.CreatesTapNote
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteFactoryTest
+[ RUN      ] NoteFactoryTest.CreatesTapNote
+[       OK ] NoteFactoryTest.CreatesTapNote (0 ms)
+[----------] 1 test from NoteFactoryTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NoteFactoryTest.CreatesTapNote" end time: Dec 11 22:00 EST
+"NoteFactoryTest.CreatesTapNote" time elapsed: 00:00:00
+----------------------------------------------------------
+
+71/73 Testing: NoteFactoryTest.CreatesHoldNote
+71/73 Test: NoteFactoryTest.CreatesHoldNote
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteFactoryTest.CreatesHoldNote" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteFactoryTest.CreatesHoldNote" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteFactoryTest.CreatesHoldNote
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteFactoryTest
+[ RUN      ] NoteFactoryTest.CreatesHoldNote
+[       OK ] NoteFactoryTest.CreatesHoldNote (0 ms)
+[----------] 1 test from NoteFactoryTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NoteFactoryTest.CreatesHoldNote" end time: Dec 11 22:00 EST
+"NoteFactoryTest.CreatesHoldNote" time elapsed: 00:00:00
+----------------------------------------------------------
+
+72/73 Testing: NoteFactoryTest.RejectsInvalidTapNote
+72/73 Test: NoteFactoryTest.RejectsInvalidTapNote
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteFactoryTest.RejectsInvalidTapNote" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteFactoryTest.RejectsInvalidTapNote" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteFactoryTest.RejectsInvalidTapNote
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteFactoryTest
+[ RUN      ] NoteFactoryTest.RejectsInvalidTapNote
+[       OK ] NoteFactoryTest.RejectsInvalidTapNote (0 ms)
+[----------] 1 test from NoteFactoryTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NoteFactoryTest.RejectsInvalidTapNote" end time: Dec 11 22:00 EST
+"NoteFactoryTest.RejectsInvalidTapNote" time elapsed: 00:00:00
+----------------------------------------------------------
+
+73/73 Testing: NoteFactoryTest.RejectsInvalidHoldNote
+73/73 Test: NoteFactoryTest.RejectsInvalidHoldNote
+Command: "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests" "--gtest_filter=NoteFactoryTest.RejectsInvalidHoldNote" "--gtest_also_run_disabled_tests"
+Directory: /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build
+"NoteFactoryTest.RejectsInvalidHoldNote" start time: Dec 11 22:00 EST
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NoteFactoryTest.RejectsInvalidHoldNote
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NoteFactoryTest
+[ RUN      ] NoteFactoryTest.RejectsInvalidHoldNote
+[       OK ] NoteFactoryTest.RejectsInvalidHoldNote (0 ms)
+[----------] 1 test from NoteFactoryTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NoteFactoryTest.RejectsInvalidHoldNote" end time: Dec 11 22:00 EST
+"NoteFactoryTest.RejectsInvalidHoldNote" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 11 22:00 EST

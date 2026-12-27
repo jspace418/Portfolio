@@ -1,0 +1,5 @@
+set(__QT_DEPLOY_TARGETS "RhythmGame;save_store_test")
+set(__QT_DEPLOY_TARGET_RhythmGame_FILE /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A2-SeongminPark-Group75/build/Desktop_Debug/RhythmGame)
+set(__QT_DEPLOY_TARGET_RhythmGame_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_save_store_test_FILE /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A2-SeongminPark-Group75/build/Desktop_Debug/save_store_test)
+set(__QT_DEPLOY_TARGET_save_store_test_TYPE EXECUTABLE)

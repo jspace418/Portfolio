@@ -1,0 +1,20 @@
+include("/usr/share/cmake/Modules/GoogleTestAddTests.cmake")
+gtest_discover_tests_impl(
+  TEST_TARGET [==[rhythm_tests]==]
+  TEST_EXECUTABLE [==[/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests]==]
+  TEST_EXECUTOR [==[]==]
+  TEST_WORKING_DIR [==[/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build]==]
+  TEST_EXTRA_ARGS [==[]==]
+  TEST_PROPERTIES [==[]==]
+  TEST_PREFIX [==[]==]
+  TEST_SUFFIX [==[]==]
+  TEST_FILTER [==[]==]
+  NO_PRETTY_TYPES [==[FALSE]==]
+  NO_PRETTY_VALUES [==[FALSE]==]
+  TEST_LIST [==[rhythm_tests_TESTS]==]
+  CTEST_FILE [==[/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_e3b0c442_tests.cmake]==]
+  TEST_DISCOVERY_TIMEOUT [==[5]==]
+  TEST_DISCOVERY_EXTRA_ARGS [==[]==]
+  TEST_XML_OUTPUT_DIR [==[]==]
+  TEST_JSON_OUTPUT_DIR [==[/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build]==]
+)

@@ -1,0 +1,104 @@
+[
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/RhythmGame_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtMultimedia -isystem /usr/include/qt6/QtNetwork -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/RhythmGame.dir/RhythmGame_autogen/mocs_compilation.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/RhythmGame_autogen/mocs_compilation.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/RhythmGame_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/RhythmGame.dir/RhythmGame_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/RhythmGame_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtMultimedia -isystem /usr/include/qt6/QtNetwork -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/RhythmGame.dir/main.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/main.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/main.cpp",
+  "output": "CMakeFiles/RhythmGame.dir/main.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/RhythmGame_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtMultimedia -isystem /usr/include/qt6/QtNetwork -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/RhythmGame.dir/ui/MainWindow.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/ui/MainWindow.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/ui/MainWindow.cpp",
+  "output": "CMakeFiles/RhythmGame.dir/ui/MainWindow.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/RhythmGame_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtMultimedia -isystem /usr/include/qt6/QtNetwork -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/RhythmGame.dir/ui/ChartView.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/ui/ChartView.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/ui/ChartView.cpp",
+  "output": "CMakeFiles/RhythmGame.dir/ui/ChartView.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/RhythmGame_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtMultimedia -isystem /usr/include/qt6/QtNetwork -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/RhythmGame.dir/core/song/ChartParser.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/core/song/ChartParser.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/core/song/ChartParser.cpp",
+  "output": "CMakeFiles/RhythmGame.dir/core/song/ChartParser.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/RhythmGame_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtMultimedia -isystem /usr/include/qt6/QtNetwork -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/RhythmGame.dir/core/song/SongLibrary.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/core/song/SongLibrary.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/core/song/SongLibrary.cpp",
+  "output": "CMakeFiles/RhythmGame.dir/core/song/SongLibrary.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/RhythmGame_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -isystem /usr/include/qt6/QtWidgets -isystem /usr/include/qt6/QtGui -isystem /usr/include/qt6/QtMultimedia -isystem /usr/include/qt6/QtNetwork -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/RhythmGame.dir/core/infrastructure/JsonSaveStore.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/core/infrastructure/JsonSaveStore.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/core/infrastructure/JsonSaveStore.cpp",
+  "output": "CMakeFiles/RhythmGame.dir/core/infrastructure/JsonSaveStore.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DQT_CORE_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/rhythm_tests.dir/rhythm_tests_autogen/mocs_compilation.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_autogen/mocs_compilation.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/rhythm_tests.dir/rhythm_tests_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DQT_CORE_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/rhythm_tests.dir/tests/chart_parser_test.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/chart_parser_test.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/chart_parser_test.cpp",
+  "output": "CMakeFiles/rhythm_tests.dir/tests/chart_parser_test.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DQT_CORE_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/rhythm_tests.dir/tests/JsonSaveStore_test.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/JsonSaveStore_test.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/JsonSaveStore_test.cpp",
+  "output": "CMakeFiles/rhythm_tests.dir/tests/JsonSaveStore_test.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DQT_CORE_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/rhythm_tests.dir/tests/gameplay_test.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/gameplay_test.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/gameplay_test.cpp",
+  "output": "CMakeFiles/rhythm_tests.dir/tests/gameplay_test.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DQT_CORE_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/rhythm_tests.dir/tests/profile_test.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/profile_test.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/profile_test.cpp",
+  "output": "CMakeFiles/rhythm_tests.dir/tests/profile_test.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DQT_CORE_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/rhythm_tests.dir/tests/game_session_test.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/game_session_test.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/game_session_test.cpp",
+  "output": "CMakeFiles/rhythm_tests.dir/tests/game_session_test.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DQT_CORE_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/rhythm_tests.dir/tests/note_judge_mock_test.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/note_judge_mock_test.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/note_judge_mock_test.cpp",
+  "output": "CMakeFiles/rhythm_tests.dir/tests/note_judge_mock_test.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DQT_CORE_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/rhythm_tests.dir/tests/note_factory_test.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/note_factory_test.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/tests/note_factory_test.cpp",
+  "output": "CMakeFiles/rhythm_tests.dir/tests/note_factory_test.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DQT_CORE_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/rhythm_tests.dir/core/song/ChartParser.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/core/song/ChartParser.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/core/song/ChartParser.cpp",
+  "output": "CMakeFiles/rhythm_tests.dir/core/song/ChartParser.cpp.o"
+},
+{
+  "directory": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build",
+  "command": "/usr/bin/c++ -DGTEST_LINKED_AS_SHARED_LIBRARY=1 -DQT_CORE_LIB -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/build/rhythm_tests_autogen/include -I/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75 -isystem /usr/include/qt6/QtCore -isystem /usr/include/qt6 -isystem /usr/lib/qt6/mkspecs/linux-g++ -g -std=c++17 -mno-direct-extern-access -o CMakeFiles/rhythm_tests.dir/core/infrastructure/JsonSaveStore.cpp.o -c /home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/core/infrastructure/JsonSaveStore.cpp",
+  "file": "/home/async/Documents/CS_Folder/COMPSCI/3307/Project_Qt/A3-SeongminPark-Group75/core/infrastructure/JsonSaveStore.cpp",
+  "output": "CMakeFiles/rhythm_tests.dir/core/infrastructure/JsonSaveStore.cpp.o"
+}
+]
