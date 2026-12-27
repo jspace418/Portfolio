@@ -7,7 +7,7 @@ Group 75:
 ## Acknowledgement
 
 Special thanks to:
- - [Reku Mochizuki](https://https://rekumczk.com/), and
+ - [Reku Mochizuki](https://rekumczk.com/), and
  - [Lime](https://kanki2.net/)
 
 for the amazing music!
