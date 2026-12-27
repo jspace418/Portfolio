@@ -70,14 +70,19 @@ sudo service mysql stop
 - Emphasis on object-oriented design, and human-computer interaction.
 - Separated into 3 parts.
 
-### [Part 1 - Proposal](/SinglePlayerRhythmGame/Proposal)
+### Disclaimer
+Per artists' request and guideline for non-profit uses, the original song files won't be published or shared to public.
+
+See each artists' website (links can be found [here](/SinglePlayerRhythmGame/Final_Submission#acknowledgement) for detailed guidelines.
+
+### Part 1 - Proposal
 - Focuses on design proposal, and project planning
 - Details in the proposal PDF.
 
-### [Part 2 - Mid-Fidelity](/SinglePlayerRhythmGame/MidFideltiy)
+### Part 2 - Mid-Fidelity
 - Partial implementation based on the proposal
 - See [README](/SinglePlayerRhythmGame/MidFidelity/README.md) for details.
 
-### [Part 3 - Final Submission](/SinglePlayerRhythmGame/Final_Submission)
+### Part 3 - Final Submission
 - Complete implementation and working software.
 - See [README](/SinglePlayerRhythmGame/Final_Submission/README.md) for details.
