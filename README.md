@@ -73,7 +73,7 @@ sudo service mysql stop
 ### Disclaimer
 Per artists' request and guideline for non-profit uses, the original song files won't be published or shared to public.
 
-See each artists' website (links can be found [here](/SinglePlayerRhythmGame/Final_Submission#acknowledgement) for detailed guidelines.
+See each artists' website (links can be found [here](/SinglePlayerRhythmGame/Final_Submission#acknowledgement)) for detailed guidelines.
 
 ### Part 1 - Proposal
 - Focuses on design proposal, and project planning
